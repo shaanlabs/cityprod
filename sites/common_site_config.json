@@ -1,0 +1,23 @@
+{
+ "background_workers": 1,
+ "default_site": "citytrader.local",
+"developer_mode": 1,
+ "dns_multitenant": false,
+ "file_watcher_port": 6787,
+ "frappe_user": "azhar",
+ "gunicorn_workers": 25,
+ "host_name": "http://192.168.1.103:8000",
+ "live_reload": true,
+ "rebase_on_pull": false,
+ "redis_cache": "redis://127.0.0.1:13000",
+ "redis_queue": "redis://127.0.0.1:11000",
+ "redis_socketio": "redis://127.0.0.1:13000",
+ "restart_supervisor_on_update": false,
+ "restart_systemd_on_update": false,
+ "serve_default_site": true,
+ "server_script_enabled": 1,
+ "shallow_clone": true,
+ "socketio_port": 9000,
+ "use_redis_auth": false,
+ "webserver_port": 8000
+}

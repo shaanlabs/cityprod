@@ -1,0 +1,10 @@
+env/
+logs/
+sites/assets/
+sites/*/private/backups/
+sites/*/private/files/
+sites/*/public/files/
+node_modules/
+__pycache__/
+*.pyc
+*.log
